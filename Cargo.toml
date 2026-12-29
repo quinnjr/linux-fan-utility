@@ -1,6 +1,6 @@
 [package]
 name = "linux-fan-utility"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "A Linux fan control daemon and TUI client using hwmon sysfs"
 license = "MIT"
